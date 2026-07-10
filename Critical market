@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Critical Market</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Critical Market</h1>
+    <p>Everything You Need, All in One Place</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Categories</a>
+    <a href="#">Contact</a>
+    <a href="#">Cart 🛒</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to Critical Market</h2>
+    <p>Buy fashion, electronics and many more products.</p>
+    <button onclick="showMessage()">Start Shopping</button>
+</section>
+
+<section>
+    <h2>Featured Products</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <h3>T-Shirt</h3>
+            <p>TZS 25,000</p>
+            <button>Add Cart</button>
+        </div>
+
+        <div class="card">
+            <h3>Smart Watch</h3>
+            <p>TZS 80,000</p>
+            <button>Add Cart</button>
+        </div>
+
+        <div class="card">
+            <h3>Shoes</h3>
+            <p>TZS 50,000</p>
+            <button>Add Cart</button>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Critical Market
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
